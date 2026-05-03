@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Real student data — never push to GitHub
+data/raw/
+data/*.xlsx
+data/*.csv
+!data/sample_attendance.csv
+
+# Distribution / build files
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
