@@ -1,0 +1,532 @@
+member_id,name,major,year,event,date
+NEPSA040,Hari Sharma,Nursing,Sophomore,Welcome Mixer,2025-09-05
+NEPSA062,Bishal Limbu,Information Technology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA033,Kritika Limbu,Computer Science,Junior,Welcome Mixer,2025-09-05
+NEPSA122,Hari Rai,Engineering,Sophomore,Welcome Mixer,2025-09-05
+NEPSA030,Anjali Adhikari,Information Technology,Junior,Welcome Mixer,2025-09-05
+NEPSA145,Aarav Shrestha,Accounting,Junior,Welcome Mixer,2025-09-05
+NEPSA056,Anjali Bhattarai,Psychology,Freshman,Welcome Mixer,2025-09-05
+NEPSA120,Nisha Limbu,Business,Senior,Welcome Mixer,2025-09-05
+NEPSA066,Manish Shrestha,Engineering,Freshman,Welcome Mixer,2025-09-05
+NEPSA095,Ayush Thapa,Psychology,Senior,Welcome Mixer,2025-09-05
+NEPSA043,Niraj Poudel,Engineering,Junior,Welcome Mixer,2025-09-05
+NEPSA146,Manish Limbu,Psychology,Junior,Welcome Mixer,2025-09-05
+NEPSA042,Kabita Adhikari,Accounting,Sophomore,Welcome Mixer,2025-09-05
+NEPSA080,Sanjay Poudel,Computer Science,Junior,Welcome Mixer,2025-09-05
+NEPSA028,Aarav Sharma,Nursing,Sophomore,Welcome Mixer,2025-09-05
+NEPSA007,Kritika Bhattarai,Accounting,Junior,Welcome Mixer,2025-09-05
+NEPSA137,Anjali Poudel,Computer Science,Senior,Welcome Mixer,2025-09-05
+NEPSA097,Anjali Khadka,Information Technology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA102,Ayush Sharma,Biology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA051,Manish Tamang,Nursing,Senior,Welcome Mixer,2025-09-05
+NEPSA020,Niraj Gurung,Psychology,Freshman,Welcome Mixer,2025-09-05
+NEPSA063,Anjali Khadka,Nursing,Senior,Welcome Mixer,2025-09-05
+NEPSA027,Ishaan Tamang,Information Technology,Freshman,Welcome Mixer,2025-09-05
+NEPSA090,Suman Adhikari,Nursing,Senior,Welcome Mixer,2025-09-05
+NEPSA099,Nisha Gurung,Computer Science,Sophomore,Welcome Mixer,2025-09-05
+NEPSA039,Aarav Gurung,Business,Freshman,Welcome Mixer,2025-09-05
+NEPSA109,Diya Bhattarai,Biology,Junior,Welcome Mixer,2025-09-05
+NEPSA088,Deepa Tamang,Accounting,Freshman,Welcome Mixer,2025-09-05
+NEPSA077,Niraj Gurung,Biology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA104,Sanjay Rai,Psychology,Junior,Welcome Mixer,2025-09-05
+NEPSA016,Deepa Karki,Psychology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA132,Prabin Magar,Psychology,Freshman,Welcome Mixer,2025-09-05
+NEPSA073,Prabin Gurung,Psychology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA101,Prabin Magar,Accounting,Junior,Welcome Mixer,2025-09-05
+NEPSA006,Deepa Adhikari,Biology,Freshman,Welcome Mixer,2025-09-05
+NEPSA045,Kabita Limbu,Business,Sophomore,Welcome Mixer,2025-09-05
+NEPSA069,Aarav Tamang,Business,Sophomore,Welcome Mixer,2025-09-05
+NEPSA055,Aarav Karki,Business,Freshman,Welcome Mixer,2025-09-05
+NEPSA085,Prabin Khadka,Business,Senior,Welcome Mixer,2025-09-05
+NEPSA048,Ayush Sharma,Computer Science,Sophomore,Welcome Mixer,2025-09-05
+NEPSA009,Diya Sharma,Accounting,Freshman,Welcome Mixer,2025-09-05
+NEPSA065,Rajesh Rai,Information Technology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA083,Rajesh Adhikari,Engineering,Junior,Welcome Mixer,2025-09-05
+NEPSA044,Anjali Karki,Psychology,Senior,Welcome Mixer,2025-09-05
+NEPSA002,Nisha Thapa,Business,Freshman,Welcome Mixer,2025-09-05
+NEPSA054,Suman Rai,Accounting,Senior,Welcome Mixer,2025-09-05
+NEPSA129,Prabin Poudel,Engineering,Junior,Welcome Mixer,2025-09-05
+NEPSA014,Nisha Poudel,Biology,Freshman,Welcome Mixer,2025-09-05
+NEPSA144,Bishal Thapa,Information Technology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA047,Puja Tamang,Engineering,Sophomore,Welcome Mixer,2025-09-05
+NEPSA082,Diya Bhattarai,Nursing,Junior,Welcome Mixer,2025-09-05
+NEPSA059,Deepa Gurung,Business,Senior,Welcome Mixer,2025-09-05
+NEPSA091,Ishaan Khadka,Biology,Junior,Welcome Mixer,2025-09-05
+NEPSA130,Kabita Limbu,Engineering,Junior,Welcome Mixer,2025-09-05
+NEPSA119,Manish Thapa,Computer Science,Freshman,Welcome Mixer,2025-09-05
+NEPSA023,Manish Karki,Information Technology,Senior,Welcome Mixer,2025-09-05
+NEPSA094,Nisha Thapa,Nursing,Senior,Welcome Mixer,2025-09-05
+NEPSA067,Puja Bhattarai,Computer Science,Junior,Welcome Mixer,2025-09-05
+NEPSA084,Manish Karki,Biology,Senior,Welcome Mixer,2025-09-05
+NEPSA035,Rajesh Karki,Engineering,Sophomore,Welcome Mixer,2025-09-05
+NEPSA079,Rajesh Thapa,Information Technology,Junior,Welcome Mixer,2025-09-05
+NEPSA114,Rajesh Gurung,Accounting,Junior,Welcome Mixer,2025-09-05
+NEPSA149,Suman Gurung,Business,Freshman,Welcome Mixer,2025-09-05
+NEPSA060,Niraj Sharma,Computer Science,Freshman,Welcome Mixer,2025-09-05
+NEPSA096,Nisha Shrestha,Nursing,Freshman,Welcome Mixer,2025-09-05
+NEPSA076,Deepa Adhikari,Business,Freshman,Welcome Mixer,2025-09-05
+NEPSA098,Manish Limbu,Psychology,Junior,Welcome Mixer,2025-09-05
+NEPSA138,Hari Khadka,Psychology,Junior,Welcome Mixer,2025-09-05
+NEPSA032,Sita Sharma,Biology,Senior,Welcome Mixer,2025-09-05
+NEPSA012,Bibek Tamang,Biology,Junior,Welcome Mixer,2025-09-05
+NEPSA036,Suman Poudel,Nursing,Freshman,Welcome Mixer,2025-09-05
+NEPSA058,Ishaan Rai,Nursing,Junior,Welcome Mixer,2025-09-05
+NEPSA100,Anjali Magar,Biology,Freshman,Welcome Mixer,2025-09-05
+NEPSA087,Ishaan Karki,Biology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA118,Nisha Karki,Biology,Sophomore,Welcome Mixer,2025-09-05
+NEPSA049,Bibek Khadka,Psychology,Freshman,Welcome Mixer,2025-09-05
+NEPSA107,Bishal Khadka,Engineering,Junior,Welcome Mixer,2025-09-05
+NEPSA004,Bibek Gurung,Engineering,Freshman,Welcome Mixer,2025-09-05
+NEPSA064,Ayush Rai,Biology,Senior,Welcome Mixer,2025-09-05
+NEPSA047,Puja Tamang,Engineering,Sophomore,Dashain Celebration,2025-10-12
+NEPSA125,Niraj Gurung,Business,Senior,Dashain Celebration,2025-10-12
+NEPSA055,Aarav Karki,Business,Freshman,Dashain Celebration,2025-10-12
+NEPSA091,Ishaan Khadka,Biology,Junior,Dashain Celebration,2025-10-12
+NEPSA067,Puja Bhattarai,Computer Science,Junior,Dashain Celebration,2025-10-12
+NEPSA088,Deepa Tamang,Accounting,Freshman,Dashain Celebration,2025-10-12
+NEPSA072,Sanjay Sharma,Accounting,Junior,Dashain Celebration,2025-10-12
+NEPSA071,Anjali Sharma,Engineering,Freshman,Dashain Celebration,2025-10-12
+NEPSA003,Puja Rai,Computer Science,Freshman,Dashain Celebration,2025-10-12
+NEPSA133,Ishaan Thapa,Engineering,Senior,Dashain Celebration,2025-10-12
+NEPSA049,Bibek Khadka,Psychology,Freshman,Dashain Celebration,2025-10-12
+NEPSA022,Prabin Sharma,Engineering,Junior,Dashain Celebration,2025-10-12
+NEPSA062,Bishal Limbu,Information Technology,Sophomore,Dashain Celebration,2025-10-12
+NEPSA105,Bishal Adhikari,Business,Senior,Dashain Celebration,2025-10-12
+NEPSA126,Ishaan Poudel,Information Technology,Junior,Dashain Celebration,2025-10-12
+NEPSA138,Hari Khadka,Psychology,Junior,Dashain Celebration,2025-10-12
+NEPSA122,Hari Rai,Engineering,Sophomore,Dashain Celebration,2025-10-12
+NEPSA136,Bishal Khadka,Engineering,Senior,Dashain Celebration,2025-10-12
+NEPSA115,Deepa Limbu,Information Technology,Sophomore,Dashain Celebration,2025-10-12
+NEPSA005,Niraj Gurung,Accounting,Sophomore,Dashain Celebration,2025-10-12
+NEPSA024,Deepa Thapa,Biology,Sophomore,Dashain Celebration,2025-10-12
+NEPSA076,Deepa Adhikari,Business,Freshman,Dashain Celebration,2025-10-12
+NEPSA057,Nisha Gurung,Engineering,Senior,Dashain Celebration,2025-10-12
+NEPSA052,Nisha Poudel,Information Technology,Senior,Dashain Celebration,2025-10-12
+NEPSA089,Diya Sharma,Nursing,Freshman,Dashain Celebration,2025-10-12
+NEPSA032,Sita Sharma,Biology,Senior,Dashain Celebration,2025-10-12
+NEPSA040,Hari Sharma,Nursing,Sophomore,Dashain Celebration,2025-10-12
+NEPSA085,Prabin Khadka,Business,Senior,Dashain Celebration,2025-10-12
+NEPSA075,Deepa Magar,Business,Freshman,Dashain Celebration,2025-10-12
+NEPSA048,Ayush Sharma,Computer Science,Sophomore,Dashain Celebration,2025-10-12
+NEPSA061,Bibek Poudel,Engineering,Sophomore,Dashain Celebration,2025-10-12
+NEPSA143,Anjali Adhikari,Computer Science,Freshman,Dashain Celebration,2025-10-12
+NEPSA068,Aarav Khadka,Information Technology,Sophomore,Dashain Celebration,2025-10-12
+NEPSA045,Kabita Limbu,Business,Sophomore,Dashain Celebration,2025-10-12
+NEPSA148,Bibek Limbu,Computer Science,Freshman,Dashain Celebration,2025-10-12
+NEPSA096,Nisha Shrestha,Nursing,Freshman,Dashain Celebration,2025-10-12
+NEPSA119,Manish Thapa,Computer Science,Freshman,Dashain Celebration,2025-10-12
+NEPSA043,Niraj Poudel,Engineering,Junior,Dashain Celebration,2025-10-12
+NEPSA046,Nisha Sharma,Psychology,Freshman,Dashain Celebration,2025-10-12
+NEPSA090,Suman Adhikari,Nursing,Senior,Dashain Celebration,2025-10-12
+NEPSA059,Deepa Gurung,Business,Senior,Dashain Celebration,2025-10-12
+NEPSA035,Rajesh Karki,Engineering,Sophomore,Dashain Celebration,2025-10-12
+NEPSA124,Nisha Thapa,Information Technology,Freshman,Dashain Celebration,2025-10-12
+NEPSA033,Kritika Limbu,Computer Science,Junior,Dashain Celebration,2025-10-12
+NEPSA030,Anjali Adhikari,Information Technology,Junior,Dashain Celebration,2025-10-12
+NEPSA016,Deepa Karki,Psychology,Sophomore,Dashain Celebration,2025-10-12
+NEPSA093,Diya Magar,Accounting,Sophomore,Dashain Celebration,2025-10-12
+NEPSA025,Nisha Bhattarai,Biology,Senior,Dashain Celebration,2025-10-12
+NEPSA041,Hari Tamang,Nursing,Junior,Dashain Celebration,2025-10-12
+NEPSA137,Anjali Poudel,Computer Science,Senior,Dashain Celebration,2025-10-12
+NEPSA132,Prabin Magar,Psychology,Freshman,Dashain Celebration,2025-10-12
+NEPSA069,Aarav Tamang,Business,Sophomore,Dashain Celebration,2025-10-12
+NEPSA098,Manish Limbu,Psychology,Junior,Dashain Celebration,2025-10-12
+NEPSA141,Ayush Rai,Psychology,Senior,Dashain Celebration,2025-10-12
+NEPSA130,Kabita Limbu,Engineering,Junior,Dashain Celebration,2025-10-12
+NEPSA103,Puja Shrestha,Computer Science,Freshman,Dashain Celebration,2025-10-12
+NEPSA028,Aarav Sharma,Nursing,Sophomore,Dashain Celebration,2025-10-12
+NEPSA135,Bishal Rai,Psychology,Senior,Dashain Celebration,2025-10-12
+NEPSA036,Suman Poudel,Nursing,Freshman,Dashain Celebration,2025-10-12
+NEPSA129,Prabin Poudel,Engineering,Junior,Dashain Celebration,2025-10-12
+NEPSA073,Prabin Gurung,Psychology,Sophomore,Tihar Festival,2025-11-01
+NEPSA026,Puja Rai,Psychology,Sophomore,Tihar Festival,2025-11-01
+NEPSA050,Kabita Gurung,Biology,Senior,Tihar Festival,2025-11-01
+NEPSA076,Deepa Adhikari,Business,Freshman,Tihar Festival,2025-11-01
+NEPSA059,Deepa Gurung,Business,Senior,Tihar Festival,2025-11-01
+NEPSA093,Diya Magar,Accounting,Sophomore,Tihar Festival,2025-11-01
+NEPSA046,Nisha Sharma,Psychology,Freshman,Tihar Festival,2025-11-01
+NEPSA078,Suman Sharma,Engineering,Junior,Tihar Festival,2025-11-01
+NEPSA004,Bibek Gurung,Engineering,Freshman,Tihar Festival,2025-11-01
+NEPSA137,Anjali Poudel,Computer Science,Senior,Tihar Festival,2025-11-01
+NEPSA033,Kritika Limbu,Computer Science,Junior,Tihar Festival,2025-11-01
+NEPSA071,Anjali Sharma,Engineering,Freshman,Tihar Festival,2025-11-01
+NEPSA012,Bibek Tamang,Biology,Junior,Tihar Festival,2025-11-01
+NEPSA014,Nisha Poudel,Biology,Freshman,Tihar Festival,2025-11-01
+NEPSA075,Deepa Magar,Business,Freshman,Tihar Festival,2025-11-01
+NEPSA140,Nisha Shrestha,Accounting,Senior,Tihar Festival,2025-11-01
+NEPSA126,Ishaan Poudel,Information Technology,Junior,Tihar Festival,2025-11-01
+NEPSA027,Ishaan Tamang,Information Technology,Freshman,Tihar Festival,2025-11-01
+NEPSA142,Kritika Limbu,Nursing,Freshman,Tihar Festival,2025-11-01
+NEPSA150,Ayush Gurung,Engineering,Freshman,Tihar Festival,2025-11-01
+NEPSA121,Bishal Karki,Engineering,Senior,Tihar Festival,2025-11-01
+NEPSA123,Ayush Poudel,Business,Senior,Tihar Festival,2025-11-01
+NEPSA113,Anjali Tamang,Computer Science,Junior,Tihar Festival,2025-11-01
+NEPSA044,Anjali Karki,Psychology,Senior,Tihar Festival,2025-11-01
+NEPSA024,Deepa Thapa,Biology,Sophomore,Tihar Festival,2025-11-01
+NEPSA124,Nisha Thapa,Information Technology,Freshman,Tihar Festival,2025-11-01
+NEPSA007,Kritika Bhattarai,Accounting,Junior,Tihar Festival,2025-11-01
+NEPSA135,Bishal Rai,Psychology,Senior,Tihar Festival,2025-11-01
+NEPSA130,Kabita Limbu,Engineering,Junior,Tihar Festival,2025-11-01
+NEPSA111,Niraj Thapa,Engineering,Senior,Tihar Festival,2025-11-01
+NEPSA062,Bishal Limbu,Information Technology,Sophomore,Tihar Festival,2025-11-01
+NEPSA015,Nisha Sharma,Accounting,Junior,Tihar Festival,2025-11-01
+NEPSA106,Puja Gurung,Biology,Freshman,Tihar Festival,2025-11-01
+NEPSA009,Diya Sharma,Accounting,Freshman,Tihar Festival,2025-11-01
+NEPSA052,Nisha Poudel,Information Technology,Senior,Tihar Festival,2025-11-01
+NEPSA063,Anjali Khadka,Nursing,Senior,Tihar Festival,2025-11-01
+NEPSA010,Suman Magar,Biology,Freshman,Tihar Festival,2025-11-01
+NEPSA074,Prabin Rai,Nursing,Junior,Tihar Festival,2025-11-01
+NEPSA081,Diya Thapa,Biology,Freshman,Tihar Festival,2025-11-01
+NEPSA088,Deepa Tamang,Accounting,Freshman,Tihar Festival,2025-11-01
+NEPSA125,Niraj Gurung,Business,Senior,Tihar Festival,2025-11-01
+NEPSA020,Niraj Gurung,Psychology,Freshman,Tihar Festival,2025-11-01
+NEPSA109,Diya Bhattarai,Biology,Junior,Tihar Festival,2025-11-01
+NEPSA104,Sanjay Rai,Psychology,Junior,Tihar Festival,2025-11-01
+NEPSA131,Deepa Sharma,Biology,Sophomore,Tihar Festival,2025-11-01
+NEPSA039,Aarav Gurung,Business,Freshman,Tihar Festival,2025-11-01
+NEPSA011,Deepa Tamang,Business,Senior,Tihar Festival,2025-11-01
+NEPSA032,Sita Sharma,Biology,Senior,Tihar Festival,2025-11-01
+NEPSA016,Deepa Karki,Psychology,Sophomore,Tihar Festival,2025-11-01
+NEPSA072,Sanjay Sharma,Accounting,Junior,Tihar Festival,2025-11-01
+NEPSA098,Manish Limbu,Psychology,Junior,Tihar Festival,2025-11-01
+NEPSA054,Suman Rai,Accounting,Senior,Tihar Festival,2025-11-01
+NEPSA143,Anjali Adhikari,Computer Science,Freshman,Tihar Festival,2025-11-01
+NEPSA077,Niraj Gurung,Biology,Sophomore,Tihar Festival,2025-11-01
+NEPSA080,Sanjay Poudel,Computer Science,Junior,Tihar Festival,2025-11-01
+NEPSA029,Bishal Adhikari,Business,Senior,Tihar Festival,2025-11-01
+NEPSA067,Puja Bhattarai,Computer Science,Junior,Tihar Festival,2025-11-01
+NEPSA049,Bibek Khadka,Psychology,Freshman,Tihar Festival,2025-11-01
+NEPSA058,Ishaan Rai,Nursing,Junior,Tihar Festival,2025-11-01
+NEPSA057,Nisha Gurung,Engineering,Senior,Tihar Festival,2025-11-01
+NEPSA105,Bishal Adhikari,Business,Senior,Tihar Festival,2025-11-01
+NEPSA147,Anjali Shrestha,Accounting,Junior,Tihar Festival,2025-11-01
+NEPSA055,Aarav Karki,Business,Freshman,Tihar Festival,2025-11-01
+NEPSA040,Hari Sharma,Nursing,Sophomore,Tihar Festival,2025-11-01
+NEPSA118,Nisha Karki,Biology,Sophomore,Tihar Festival,2025-11-01
+NEPSA096,Nisha Shrestha,Nursing,Freshman,Tihar Festival,2025-11-01
+NEPSA008,Prabin Thapa,Engineering,Junior,Tihar Festival,2025-11-01
+NEPSA079,Rajesh Thapa,Information Technology,Junior,Tihar Festival,2025-11-01
+NEPSA013,Puja Gurung,Business,Freshman,Tihar Festival,2025-11-01
+NEPSA133,Ishaan Thapa,Engineering,Senior,Tihar Festival,2025-11-01
+NEPSA028,Aarav Sharma,Nursing,Sophomore,Tihar Festival,2025-11-01
+NEPSA034,Kabita Poudel,Nursing,Freshman,Tihar Festival,2025-11-01
+NEPSA107,Bishal Khadka,Engineering,Junior,Tihar Festival,2025-11-01
+NEPSA062,Bishal Limbu,Information Technology,Sophomore,Cultural Night,2025-11-22
+NEPSA045,Kabita Limbu,Business,Sophomore,Cultural Night,2025-11-22
+NEPSA142,Kritika Limbu,Nursing,Freshman,Cultural Night,2025-11-22
+NEPSA020,Niraj Gurung,Psychology,Freshman,Cultural Night,2025-11-22
+NEPSA041,Hari Tamang,Nursing,Junior,Cultural Night,2025-11-22
+NEPSA001,Diya Khadka,Biology,Sophomore,Cultural Night,2025-11-22
+NEPSA105,Bishal Adhikari,Business,Senior,Cultural Night,2025-11-22
+NEPSA116,Kabita Limbu,Nursing,Freshman,Cultural Night,2025-11-22
+NEPSA121,Bishal Karki,Engineering,Senior,Cultural Night,2025-11-22
+NEPSA075,Deepa Magar,Business,Freshman,Cultural Night,2025-11-22
+NEPSA009,Diya Sharma,Accounting,Freshman,Cultural Night,2025-11-22
+NEPSA060,Niraj Sharma,Computer Science,Freshman,Cultural Night,2025-11-22
+NEPSA074,Prabin Rai,Nursing,Junior,Cultural Night,2025-11-22
+NEPSA073,Prabin Gurung,Psychology,Sophomore,Cultural Night,2025-11-22
+NEPSA117,Rajesh Tamang,Psychology,Freshman,Cultural Night,2025-11-22
+NEPSA019,Kritika Limbu,Accounting,Junior,Cultural Night,2025-11-22
+NEPSA139,Anjali Rai,Engineering,Senior,Cultural Night,2025-11-22
+NEPSA068,Aarav Khadka,Information Technology,Sophomore,Cultural Night,2025-11-22
+NEPSA051,Manish Tamang,Nursing,Senior,Cultural Night,2025-11-22
+NEPSA109,Diya Bhattarai,Biology,Junior,Cultural Night,2025-11-22
+NEPSA030,Anjali Adhikari,Information Technology,Junior,Cultural Night,2025-11-22
+NEPSA058,Ishaan Rai,Nursing,Junior,Cultural Night,2025-11-22
+NEPSA039,Aarav Gurung,Business,Freshman,Cultural Night,2025-11-22
+NEPSA136,Bishal Khadka,Engineering,Senior,Cultural Night,2025-11-22
+NEPSA035,Rajesh Karki,Engineering,Sophomore,Cultural Night,2025-11-22
+NEPSA106,Puja Gurung,Biology,Freshman,Cultural Night,2025-11-22
+NEPSA135,Bishal Rai,Psychology,Senior,Cultural Night,2025-11-22
+NEPSA010,Suman Magar,Biology,Freshman,Cultural Night,2025-11-22
+NEPSA008,Prabin Thapa,Engineering,Junior,Cultural Night,2025-11-22
+NEPSA022,Prabin Sharma,Engineering,Junior,Cultural Night,2025-11-22
+NEPSA102,Ayush Sharma,Biology,Sophomore,Cultural Night,2025-11-22
+NEPSA040,Hari Sharma,Nursing,Sophomore,Cultural Night,2025-11-22
+NEPSA077,Niraj Gurung,Biology,Sophomore,Cultural Night,2025-11-22
+NEPSA096,Nisha Shrestha,Nursing,Freshman,Cultural Night,2025-11-22
+NEPSA125,Niraj Gurung,Business,Senior,Cultural Night,2025-11-22
+NEPSA137,Anjali Poudel,Computer Science,Senior,Cultural Night,2025-11-22
+NEPSA037,Sanjay Magar,Information Technology,Freshman,Cultural Night,2025-11-22
+NEPSA057,Nisha Gurung,Engineering,Senior,Cultural Night,2025-11-22
+NEPSA016,Deepa Karki,Psychology,Sophomore,Cultural Night,2025-11-22
+NEPSA134,Ishaan Bhattarai,Engineering,Freshman,Cultural Night,2025-11-22
+NEPSA089,Diya Sharma,Nursing,Freshman,Cultural Night,2025-11-22
+NEPSA128,Kritika Bhattarai,Information Technology,Senior,Cultural Night,2025-11-22
+NEPSA090,Suman Adhikari,Nursing,Senior,Cultural Night,2025-11-22
+NEPSA052,Nisha Poudel,Information Technology,Senior,Cultural Night,2025-11-22
+NEPSA126,Ishaan Poudel,Information Technology,Junior,Cultural Night,2025-11-22
+NEPSA065,Rajesh Rai,Information Technology,Sophomore,Cultural Night,2025-11-22
+NEPSA070,Bibek Adhikari,Business,Sophomore,Cultural Night,2025-11-22
+NEPSA064,Ayush Rai,Biology,Senior,Cultural Night,2025-11-22
+NEPSA113,Anjali Tamang,Computer Science,Junior,Cultural Night,2025-11-22
+NEPSA011,Deepa Tamang,Business,Senior,Cultural Night,2025-11-22
+NEPSA011,Deepa Tamang,Business,Senior,Street Food Festival,2026-04-14
+NEPSA111,Niraj Thapa,Engineering,Senior,Street Food Festival,2026-04-14
+NEPSA083,Rajesh Adhikari,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA065,Rajesh Rai,Information Technology,Sophomore,Street Food Festival,2026-04-14
+NEPSA007,Kritika Bhattarai,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA024,Deepa Thapa,Biology,Sophomore,Street Food Festival,2026-04-14
+NEPSA059,Deepa Gurung,Business,Senior,Street Food Festival,2026-04-14
+NEPSA006,Deepa Adhikari,Biology,Freshman,Street Food Festival,2026-04-14
+NEPSA069,Aarav Tamang,Business,Sophomore,Street Food Festival,2026-04-14
+NEPSA150,Ayush Gurung,Engineering,Freshman,Street Food Festival,2026-04-14
+NEPSA045,Kabita Limbu,Business,Sophomore,Street Food Festival,2026-04-14
+NEPSA121,Bishal Karki,Engineering,Senior,Street Food Festival,2026-04-14
+NEPSA133,Ishaan Thapa,Engineering,Senior,Street Food Festival,2026-04-14
+NEPSA114,Rajesh Gurung,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA072,Sanjay Sharma,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA047,Puja Tamang,Engineering,Sophomore,Street Food Festival,2026-04-14
+NEPSA112,Anjali Karki,Nursing,Junior,Street Food Festival,2026-04-14
+NEPSA126,Ishaan Poudel,Information Technology,Junior,Street Food Festival,2026-04-14
+NEPSA145,Aarav Shrestha,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA139,Anjali Rai,Engineering,Senior,Street Food Festival,2026-04-14
+NEPSA090,Suman Adhikari,Nursing,Senior,Street Food Festival,2026-04-14
+NEPSA105,Bishal Adhikari,Business,Senior,Street Food Festival,2026-04-14
+NEPSA086,Prabin Khadka,Computer Science,Junior,Street Food Festival,2026-04-14
+NEPSA042,Kabita Adhikari,Accounting,Sophomore,Street Food Festival,2026-04-14
+NEPSA128,Kritika Bhattarai,Information Technology,Senior,Street Food Festival,2026-04-14
+NEPSA014,Nisha Poudel,Biology,Freshman,Street Food Festival,2026-04-14
+NEPSA110,Bishal Magar,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA021,Nisha Khadka,Psychology,Senior,Street Food Festival,2026-04-14
+NEPSA043,Niraj Poudel,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA053,Manish Sharma,Business,Senior,Street Food Festival,2026-04-14
+NEPSA089,Diya Sharma,Nursing,Freshman,Street Food Festival,2026-04-14
+NEPSA064,Ayush Rai,Biology,Senior,Street Food Festival,2026-04-14
+NEPSA037,Sanjay Magar,Information Technology,Freshman,Street Food Festival,2026-04-14
+NEPSA085,Prabin Khadka,Business,Senior,Street Food Festival,2026-04-14
+NEPSA052,Nisha Poudel,Information Technology,Senior,Street Food Festival,2026-04-14
+NEPSA129,Prabin Poudel,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA098,Manish Limbu,Psychology,Junior,Street Food Festival,2026-04-14
+NEPSA071,Anjali Sharma,Engineering,Freshman,Street Food Festival,2026-04-14
+NEPSA005,Niraj Gurung,Accounting,Sophomore,Street Food Festival,2026-04-14
+NEPSA144,Bishal Thapa,Information Technology,Sophomore,Street Food Festival,2026-04-14
+NEPSA012,Bibek Tamang,Biology,Junior,Street Food Festival,2026-04-14
+NEPSA041,Hari Tamang,Nursing,Junior,Street Food Festival,2026-04-14
+NEPSA033,Kritika Limbu,Computer Science,Junior,Street Food Festival,2026-04-14
+NEPSA127,Deepa Adhikari,Accounting,Senior,Street Food Festival,2026-04-14
+NEPSA015,Nisha Sharma,Accounting,Junior,Street Food Festival,2026-04-14
+NEPSA099,Nisha Gurung,Computer Science,Sophomore,Street Food Festival,2026-04-14
+NEPSA116,Kabita Limbu,Nursing,Freshman,Street Food Festival,2026-04-14
+NEPSA066,Manish Shrestha,Engineering,Freshman,Street Food Festival,2026-04-14
+NEPSA001,Diya Khadka,Biology,Sophomore,Street Food Festival,2026-04-14
+NEPSA117,Rajesh Tamang,Psychology,Freshman,Street Food Festival,2026-04-14
+NEPSA070,Bibek Adhikari,Business,Sophomore,Street Food Festival,2026-04-14
+NEPSA060,Niraj Sharma,Computer Science,Freshman,Street Food Festival,2026-04-14
+NEPSA131,Deepa Sharma,Biology,Sophomore,Street Food Festival,2026-04-14
+NEPSA146,Manish Limbu,Psychology,Junior,Street Food Festival,2026-04-14
+NEPSA025,Nisha Bhattarai,Biology,Senior,Street Food Festival,2026-04-14
+NEPSA067,Puja Bhattarai,Computer Science,Junior,Street Food Festival,2026-04-14
+NEPSA135,Bishal Rai,Psychology,Senior,Street Food Festival,2026-04-14
+NEPSA080,Sanjay Poudel,Computer Science,Junior,Street Food Festival,2026-04-14
+NEPSA119,Manish Thapa,Computer Science,Freshman,Street Food Festival,2026-04-14
+NEPSA081,Diya Thapa,Biology,Freshman,Street Food Festival,2026-04-14
+NEPSA057,Nisha Gurung,Engineering,Senior,Street Food Festival,2026-04-14
+NEPSA097,Anjali Khadka,Information Technology,Sophomore,Street Food Festival,2026-04-14
+NEPSA027,Ishaan Tamang,Information Technology,Freshman,Street Food Festival,2026-04-14
+NEPSA035,Rajesh Karki,Engineering,Sophomore,Street Food Festival,2026-04-14
+NEPSA113,Anjali Tamang,Computer Science,Junior,Street Food Festival,2026-04-14
+NEPSA017,Suman Magar,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA118,Nisha Karki,Biology,Sophomore,Street Food Festival,2026-04-14
+NEPSA130,Kabita Limbu,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA063,Anjali Khadka,Nursing,Senior,Street Food Festival,2026-04-14
+NEPSA016,Deepa Karki,Psychology,Sophomore,Street Food Festival,2026-04-14
+NEPSA004,Bibek Gurung,Engineering,Freshman,Street Food Festival,2026-04-14
+NEPSA078,Suman Sharma,Engineering,Junior,Street Food Festival,2026-04-14
+NEPSA031,Niraj Khadka,Business,Junior,Street Food Festival,2026-04-14
+NEPSA123,Ayush Poudel,Business,Senior,Street Food Festival,2026-04-14
+NEPSA040,Hari Sharma,Nursing,Sophomore,Street Food Festival,2026-04-14
+NEPSA138,Hari Khadka,Psychology,Junior,Street Food Festival,2026-04-14
+NEPSA002,Nisha Thapa,Business,Freshman,Street Food Festival,2026-04-14
+NEPSA075,Deepa Magar,Business,Freshman,Street Food Festival,2026-04-14
+NEPSA024,Deepa Thapa,Biology,Sophomore,Holi Celebration,2026-03-15
+NEPSA058,Ishaan Rai,Nursing,Junior,Holi Celebration,2026-03-15
+NEPSA030,Anjali Adhikari,Information Technology,Junior,Holi Celebration,2026-03-15
+NEPSA119,Manish Thapa,Computer Science,Freshman,Holi Celebration,2026-03-15
+NEPSA031,Niraj Khadka,Business,Junior,Holi Celebration,2026-03-15
+NEPSA040,Hari Sharma,Nursing,Sophomore,Holi Celebration,2026-03-15
+NEPSA128,Kritika Bhattarai,Information Technology,Senior,Holi Celebration,2026-03-15
+NEPSA075,Deepa Magar,Business,Freshman,Holi Celebration,2026-03-15
+NEPSA131,Deepa Sharma,Biology,Sophomore,Holi Celebration,2026-03-15
+NEPSA070,Bibek Adhikari,Business,Sophomore,Holi Celebration,2026-03-15
+NEPSA107,Bishal Khadka,Engineering,Junior,Holi Celebration,2026-03-15
+NEPSA124,Nisha Thapa,Information Technology,Freshman,Holi Celebration,2026-03-15
+NEPSA121,Bishal Karki,Engineering,Senior,Holi Celebration,2026-03-15
+NEPSA063,Anjali Khadka,Nursing,Senior,Holi Celebration,2026-03-15
+NEPSA117,Rajesh Tamang,Psychology,Freshman,Holi Celebration,2026-03-15
+NEPSA038,Diya Magar,Biology,Sophomore,Holi Celebration,2026-03-15
+NEPSA099,Nisha Gurung,Computer Science,Sophomore,Holi Celebration,2026-03-15
+NEPSA049,Bibek Khadka,Psychology,Freshman,Holi Celebration,2026-03-15
+NEPSA142,Kritika Limbu,Nursing,Freshman,Holi Celebration,2026-03-15
+NEPSA035,Rajesh Karki,Engineering,Sophomore,Holi Celebration,2026-03-15
+NEPSA018,Bibek Adhikari,Nursing,Sophomore,Holi Celebration,2026-03-15
+NEPSA071,Anjali Sharma,Engineering,Freshman,Holi Celebration,2026-03-15
+NEPSA140,Nisha Shrestha,Accounting,Senior,Holi Celebration,2026-03-15
+NEPSA044,Anjali Karki,Psychology,Senior,Holi Celebration,2026-03-15
+NEPSA120,Nisha Limbu,Business,Senior,Holi Celebration,2026-03-15
+NEPSA101,Prabin Magar,Accounting,Junior,Holi Celebration,2026-03-15
+NEPSA065,Rajesh Rai,Information Technology,Sophomore,Holi Celebration,2026-03-15
+NEPSA132,Prabin Magar,Psychology,Freshman,Holi Celebration,2026-03-15
+NEPSA106,Puja Gurung,Biology,Freshman,Holi Celebration,2026-03-15
+NEPSA001,Diya Khadka,Biology,Sophomore,Holi Celebration,2026-03-15
+NEPSA037,Sanjay Magar,Information Technology,Freshman,Holi Celebration,2026-03-15
+NEPSA093,Diya Magar,Accounting,Sophomore,Holi Celebration,2026-03-15
+NEPSA039,Aarav Gurung,Business,Freshman,Holi Celebration,2026-03-15
+NEPSA108,Bishal Sharma,Psychology,Junior,Holi Celebration,2026-03-15
+NEPSA076,Deepa Adhikari,Business,Freshman,Holi Celebration,2026-03-15
+NEPSA143,Anjali Adhikari,Computer Science,Freshman,Holi Celebration,2026-03-15
+NEPSA085,Prabin Khadka,Business,Senior,Holi Celebration,2026-03-15
+NEPSA137,Anjali Poudel,Computer Science,Senior,Holi Celebration,2026-03-15
+NEPSA111,Niraj Thapa,Engineering,Senior,Holi Celebration,2026-03-15
+NEPSA020,Niraj Gurung,Psychology,Freshman,Holi Celebration,2026-03-15
+NEPSA149,Suman Gurung,Business,Freshman,Holi Celebration,2026-03-15
+NEPSA069,Aarav Tamang,Business,Sophomore,Holi Celebration,2026-03-15
+NEPSA062,Bishal Limbu,Information Technology,Sophomore,Holi Celebration,2026-03-15
+NEPSA045,Kabita Limbu,Business,Sophomore,Holi Celebration,2026-03-15
+NEPSA043,Niraj Poudel,Engineering,Junior,Holi Celebration,2026-03-15
+NEPSA129,Prabin Poudel,Engineering,Junior,Holi Celebration,2026-03-15
+NEPSA098,Manish Limbu,Psychology,Junior,Holi Celebration,2026-03-15
+NEPSA141,Ayush Rai,Psychology,Senior,Holi Celebration,2026-03-15
+NEPSA133,Ishaan Thapa,Engineering,Senior,Holi Celebration,2026-03-15
+NEPSA059,Deepa Gurung,Business,Senior,Holi Celebration,2026-03-15
+NEPSA042,Kabita Adhikari,Accounting,Sophomore,Holi Celebration,2026-03-15
+NEPSA025,Nisha Bhattarai,Biology,Senior,Holi Celebration,2026-03-15
+NEPSA090,Suman Adhikari,Nursing,Senior,Holi Celebration,2026-03-15
+NEPSA146,Manish Limbu,Psychology,Junior,Holi Celebration,2026-03-15
+NEPSA074,Prabin Rai,Nursing,Junior,Holi Celebration,2026-03-15
+NEPSA050,Kabita Gurung,Biology,Senior,Holi Celebration,2026-03-15
+NEPSA148,Bibek Limbu,Computer Science,Freshman,Holi Celebration,2026-03-15
+NEPSA053,Manish Sharma,Business,Senior,Holi Celebration,2026-03-15
+NEPSA006,Deepa Adhikari,Biology,Freshman,Holi Celebration,2026-03-15
+NEPSA041,Hari Tamang,Nursing,Junior,Holi Celebration,2026-03-15
+NEPSA061,Bibek Poudel,Engineering,Sophomore,Holi Celebration,2026-03-15
+NEPSA102,Ayush Sharma,Biology,Sophomore,Holi Celebration,2026-03-15
+NEPSA095,Ayush Thapa,Psychology,Senior,Holi Celebration,2026-03-15
+NEPSA114,Rajesh Gurung,Accounting,Junior,Holi Celebration,2026-03-15
+NEPSA084,Manish Karki,Biology,Senior,Holi Celebration,2026-03-15
+NEPSA112,Anjali Karki,Nursing,Junior,Holi Celebration,2026-03-15
+NEPSA010,Suman Magar,Biology,Freshman,Nepali New Year,2026-04-13
+NEPSA033,Kritika Limbu,Computer Science,Junior,Nepali New Year,2026-04-13
+NEPSA129,Prabin Poudel,Engineering,Junior,Nepali New Year,2026-04-13
+NEPSA085,Prabin Khadka,Business,Senior,Nepali New Year,2026-04-13
+NEPSA026,Puja Rai,Psychology,Sophomore,Nepali New Year,2026-04-13
+NEPSA113,Anjali Tamang,Computer Science,Junior,Nepali New Year,2026-04-13
+NEPSA146,Manish Limbu,Psychology,Junior,Nepali New Year,2026-04-13
+NEPSA135,Bishal Rai,Psychology,Senior,Nepali New Year,2026-04-13
+NEPSA117,Rajesh Tamang,Psychology,Freshman,Nepali New Year,2026-04-13
+NEPSA004,Bibek Gurung,Engineering,Freshman,Nepali New Year,2026-04-13
+NEPSA037,Sanjay Magar,Information Technology,Freshman,Nepali New Year,2026-04-13
+NEPSA105,Bishal Adhikari,Business,Senior,Nepali New Year,2026-04-13
+NEPSA040,Hari Sharma,Nursing,Sophomore,Nepali New Year,2026-04-13
+NEPSA020,Niraj Gurung,Psychology,Freshman,Nepali New Year,2026-04-13
+NEPSA121,Bishal Karki,Engineering,Senior,Nepali New Year,2026-04-13
+NEPSA068,Aarav Khadka,Information Technology,Sophomore,Nepali New Year,2026-04-13
+NEPSA087,Ishaan Karki,Biology,Sophomore,Nepali New Year,2026-04-13
+NEPSA102,Ayush Sharma,Biology,Sophomore,Nepali New Year,2026-04-13
+NEPSA021,Nisha Khadka,Psychology,Senior,Nepali New Year,2026-04-13
+NEPSA147,Anjali Shrestha,Accounting,Junior,Nepali New Year,2026-04-13
+NEPSA098,Manish Limbu,Psychology,Junior,Nepali New Year,2026-04-13
+NEPSA082,Diya Bhattarai,Nursing,Junior,Nepali New Year,2026-04-13
+NEPSA125,Niraj Gurung,Business,Senior,Nepali New Year,2026-04-13
+NEPSA112,Anjali Karki,Nursing,Junior,Nepali New Year,2026-04-13
+NEPSA070,Bibek Adhikari,Business,Sophomore,Nepali New Year,2026-04-13
+NEPSA005,Niraj Gurung,Accounting,Sophomore,Nepali New Year,2026-04-13
+NEPSA080,Sanjay Poudel,Computer Science,Junior,Nepali New Year,2026-04-13
+NEPSA009,Diya Sharma,Accounting,Freshman,Nepali New Year,2026-04-13
+NEPSA031,Niraj Khadka,Business,Junior,Nepali New Year,2026-04-13
+NEPSA081,Diya Thapa,Biology,Freshman,Nepali New Year,2026-04-13
+NEPSA088,Deepa Tamang,Accounting,Freshman,Nepali New Year,2026-04-13
+NEPSA118,Nisha Karki,Biology,Sophomore,Nepali New Year,2026-04-13
+NEPSA140,Nisha Shrestha,Accounting,Senior,Nepali New Year,2026-04-13
+NEPSA030,Anjali Adhikari,Information Technology,Junior,Nepali New Year,2026-04-13
+NEPSA096,Nisha Shrestha,Nursing,Freshman,Nepali New Year,2026-04-13
+NEPSA012,Bibek Tamang,Biology,Junior,Nepali New Year,2026-04-13
+NEPSA056,Anjali Bhattarai,Psychology,Freshman,Nepali New Year,2026-04-13
+NEPSA013,Puja Gurung,Business,Freshman,Nepali New Year,2026-04-13
+NEPSA130,Kabita Limbu,Engineering,Junior,Nepali New Year,2026-04-13
+NEPSA148,Bibek Limbu,Computer Science,Freshman,Nepali New Year,2026-04-13
+NEPSA091,Ishaan Khadka,Biology,Junior,Nepali New Year,2026-04-13
+NEPSA145,Aarav Shrestha,Accounting,Junior,Nepali New Year,2026-04-13
+NEPSA057,Nisha Gurung,Engineering,Senior,Nepali New Year,2026-04-13
+NEPSA022,Prabin Sharma,Engineering,Junior,Nepali New Year,2026-04-13
+NEPSA089,Diya Sharma,Nursing,Freshman,Nepali New Year,2026-04-13
+NEPSA039,Aarav Gurung,Business,Freshman,Nepali New Year,2026-04-13
+NEPSA141,Ayush Rai,Psychology,Senior,Nepali New Year,2026-04-13
+NEPSA006,Deepa Adhikari,Biology,Freshman,Nepali New Year,2026-04-13
+NEPSA042,Kabita Adhikari,Accounting,Sophomore,Nepali New Year,2026-04-13
+NEPSA008,Prabin Thapa,Engineering,Junior,Nepali New Year,2026-04-13
+NEPSA038,Diya Magar,Biology,Sophomore,Nepali New Year,2026-04-13
+NEPSA046,Nisha Sharma,Psychology,Freshman,Nepali New Year,2026-04-13
+NEPSA048,Ayush Sharma,Computer Science,Sophomore,Nepali New Year,2026-04-13
+NEPSA114,Rajesh Gurung,Accounting,Junior,Nepali New Year,2026-04-13
+NEPSA019,Kritika Limbu,Accounting,Junior,Nepali New Year,2026-04-13
+NEPSA032,Sita Sharma,Biology,Senior,Nepali New Year,2026-04-13
+NEPSA143,Anjali Adhikari,Computer Science,Freshman,Nepali New Year,2026-04-13
+NEPSA053,Manish Sharma,Business,Senior,Nepali New Year,2026-04-13
+NEPSA073,Prabin Gurung,Psychology,Sophomore,Nepali New Year,2026-04-13
+NEPSA120,Nisha Limbu,Business,Senior,Nepali New Year,2026-04-13
+NEPSA024,Deepa Thapa,Biology,Sophomore,Nepali New Year,2026-04-13
+NEPSA107,Bishal Khadka,Engineering,Junior,Nepali New Year,2026-04-13
+NEPSA023,Manish Karki,Information Technology,Senior,Nepali New Year,2026-04-13
+NEPSA011,Deepa Tamang,Business,Senior,Nepali New Year,2026-04-13
+NEPSA079,Rajesh Thapa,Information Technology,Junior,Nepali New Year,2026-04-13
+NEPSA049,Bibek Khadka,Psychology,Freshman,Nepali New Year,2026-04-13
+NEPSA124,Nisha Thapa,Information Technology,Freshman,Nepali New Year,2026-04-13
+NEPSA122,Hari Rai,Engineering,Sophomore,Nepali New Year,2026-04-13
+NEPSA064,Ayush Rai,Biology,Senior,Nepali New Year,2026-04-13
+NEPSA075,Deepa Magar,Business,Freshman,Nepali New Year,2026-04-13
+NEPSA116,Kabita Limbu,Nursing,Freshman,Nepali New Year,2026-04-13
+NEPSA119,Manish Thapa,Computer Science,Freshman,End of Year Banquet,2026-05-03
+NEPSA066,Manish Shrestha,Engineering,Freshman,End of Year Banquet,2026-05-03
+NEPSA118,Nisha Karki,Biology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA149,Suman Gurung,Business,Freshman,End of Year Banquet,2026-05-03
+NEPSA003,Puja Rai,Computer Science,Freshman,End of Year Banquet,2026-05-03
+NEPSA120,Nisha Limbu,Business,Senior,End of Year Banquet,2026-05-03
+NEPSA074,Prabin Rai,Nursing,Junior,End of Year Banquet,2026-05-03
+NEPSA140,Nisha Shrestha,Accounting,Senior,End of Year Banquet,2026-05-03
+NEPSA041,Hari Tamang,Nursing,Junior,End of Year Banquet,2026-05-03
+NEPSA019,Kritika Limbu,Accounting,Junior,End of Year Banquet,2026-05-03
+NEPSA114,Rajesh Gurung,Accounting,Junior,End of Year Banquet,2026-05-03
+NEPSA089,Diya Sharma,Nursing,Freshman,End of Year Banquet,2026-05-03
+NEPSA077,Niraj Gurung,Biology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA109,Diya Bhattarai,Biology,Junior,End of Year Banquet,2026-05-03
+NEPSA065,Rajesh Rai,Information Technology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA117,Rajesh Tamang,Psychology,Freshman,End of Year Banquet,2026-05-03
+NEPSA078,Suman Sharma,Engineering,Junior,End of Year Banquet,2026-05-03
+NEPSA051,Manish Tamang,Nursing,Senior,End of Year Banquet,2026-05-03
+NEPSA099,Nisha Gurung,Computer Science,Sophomore,End of Year Banquet,2026-05-03
+NEPSA124,Nisha Thapa,Information Technology,Freshman,End of Year Banquet,2026-05-03
+NEPSA028,Aarav Sharma,Nursing,Sophomore,End of Year Banquet,2026-05-03
+NEPSA061,Bibek Poudel,Engineering,Sophomore,End of Year Banquet,2026-05-03
+NEPSA098,Manish Limbu,Psychology,Junior,End of Year Banquet,2026-05-03
+NEPSA144,Bishal Thapa,Information Technology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA046,Nisha Sharma,Psychology,Freshman,End of Year Banquet,2026-05-03
+NEPSA127,Deepa Adhikari,Accounting,Senior,End of Year Banquet,2026-05-03
+NEPSA038,Diya Magar,Biology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA090,Suman Adhikari,Nursing,Senior,End of Year Banquet,2026-05-03
+NEPSA131,Deepa Sharma,Biology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA146,Manish Limbu,Psychology,Junior,End of Year Banquet,2026-05-03
+NEPSA107,Bishal Khadka,Engineering,Junior,End of Year Banquet,2026-05-03
+NEPSA085,Prabin Khadka,Business,Senior,End of Year Banquet,2026-05-03
+NEPSA133,Ishaan Thapa,Engineering,Senior,End of Year Banquet,2026-05-03
+NEPSA036,Suman Poudel,Nursing,Freshman,End of Year Banquet,2026-05-03
+NEPSA002,Nisha Thapa,Business,Freshman,End of Year Banquet,2026-05-03
+NEPSA073,Prabin Gurung,Psychology,Sophomore,End of Year Banquet,2026-05-03
+NEPSA111,Niraj Thapa,Engineering,Senior,End of Year Banquet,2026-05-03
+NEPSA088,Deepa Tamang,Accounting,Freshman,End of Year Banquet,2026-05-03
+NEPSA100,Anjali Magar,Biology,Freshman,End of Year Banquet,2026-05-03
+NEPSA096,Nisha Shrestha,Nursing,Freshman,End of Year Banquet,2026-05-03
+NEPSA007,Kritika Bhattarai,Accounting,Junior,End of Year Banquet,2026-05-03
+NEPSA134,Ishaan Bhattarai,Engineering,Freshman,End of Year Banquet,2026-05-03
+NEPSA143,Anjali Adhikari,Computer Science,Freshman,End of Year Banquet,2026-05-03
+NEPSA064,Ayush Rai,Biology,Senior,End of Year Banquet,2026-05-03
+NEPSA037,Sanjay Magar,Information Technology,Freshman,End of Year Banquet,2026-05-03
+NEPSA112,Anjali Karki,Nursing,Junior,End of Year Banquet,2026-05-03
+NEPSA103,Puja Shrestha,Computer Science,Freshman,End of Year Banquet,2026-05-03
+NEPSA030,Anjali Adhikari,Information Technology,Junior,End of Year Banquet,2026-05-03
+NEPSA137,Anjali Poudel,Computer Science,Senior,End of Year Banquet,2026-05-03
+NEPSA126,Ishaan Poudel,Information Technology,Junior,End of Year Banquet,2026-05-03
+NEPSA029,Bishal Adhikari,Business,Senior,End of Year Banquet,2026-05-03
+NEPSA082,Diya Bhattarai,Nursing,Junior,End of Year Banquet,2026-05-03
+NEPSA025,Nisha Bhattarai,Biology,Senior,End of Year Banquet,2026-05-03
+NEPSA080,Sanjay Poudel,Computer Science,Junior,End of Year Banquet,2026-05-03
